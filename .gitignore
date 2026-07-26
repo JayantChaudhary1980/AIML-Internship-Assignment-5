@@ -1,0 +1,6 @@
+venv/
+WA_Fn-UseC_-HR-Employee-Attrition.csv
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
